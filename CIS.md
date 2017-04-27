@@ -11,7 +11,15 @@ CIS и CR это два элемента UI игры, призванные да�
 В качестве временного решения мы отображаем следующую информацию: В левой колонке, аватарка персонажа и под ней в колонку промаркированные цветом [[Aтрибуты]] (только те что выше 0). 
 В правой области экрана - текстовое описание, примерно следующего вида.
 
-    [person.name][person.nickname] is a[age.description][genus.description][gender.description].[relations] {cap_possesive} alignment is [aggregated_alignment] and sexually {pronoun} is [person.sexual_type.name] [person.sexual_orientation.name]. 
+    [person.name][person.nickname] is a[age.description][genus.description][gender.description].[homeworld.description][occupation.description].[relations] {cap_possesive} alignment is [aggregated_alignment] and sexually {pronoun} is [person.sexual_type.name] [person.sexual_orientation.name]. 
+
+    {person.name}[constitution.description][shape.description]. [appearence.description]   
+
+    описания всех особенностей потребностей
+
+    [person.attraction][person.attractiveness][person.favor][person.respect]
+
+    
 
 
 
