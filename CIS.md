@@ -13,7 +13,7 @@ CIS и CR это два элемента UI игры, призванные да�
 
     [person.name][person.nickname] is a[age.description][genus.description][gender.description].[homeworld.description][occupation.description].[relations] {cap_possesive} alignment is [aggregated_alignment] and sexually {pronoun} is [person.sexual_type.name] [person.sexual_orientation.name]. 
 
-    {person.name}[constitution.description][shape.description].[appearence.description][quirk.desctiption]   
+    {person.name}[constitution.description][shape.description]. {pronoun} [appearence.description].[quirk.desctiption]   
 
     описания всех особенностей потребностей
 
