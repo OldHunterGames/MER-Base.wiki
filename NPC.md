@@ -1,1 +1,1 @@
-NPC - non player [[character| Персонажи]].
+NPC - non player [[character| Персонаж]].
